@@ -1,0 +1,185 @@
+{
+  "personal": {
+    "name": "Muhammad Rizky",
+    "title": "Mahasiswa Teknik Grafika",
+    "campus": "Politeknik Negeri Media Kreatif",
+    "location": "Jakarta",
+    "semester": "Semester 6",
+    "bio": "Saya merupakan mahasiswa program studi Teknik Grafika di Politeknik Negeri Media Kreatif, Jakarta. Portofolio ini menjadi ruang untuk memperkenalkan fokus saya: menghubungkan desain, proses cetak, dan penyelesaian akhir menjadi satu kesatuan.",
+    "instagram": "https://www.instagram.com/nndvkii__?knvt=MXJvd2wya21veWJjcg==",
+    "whatsapp": "https://wa.me/6285710795851?s=t",
+    "phone": "0857 1079 5851",
+    "portfolioPdf": "https://drive.google.com/file/d/1__J3MEP7menv1wpF43X_DvldK-T7PFdM/view?usp=drivesdk",
+    "cv": "https://drive.google.com/file/d/10uM5V3wLX79rzSq4ThWAUjFnUFZBJU_t/view?usp=drivesdk"
+  },
+  "education": [
+    {
+      "school": "Politeknik Negeri Media Kreatif",
+      "program": "Teknik Grafika",
+      "location": "Jakarta",
+      "status": "Semester 6"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Semifinalis — OASIS Chapter 9",
+      "issuer": "HMTL-Universitas Bakrie",
+      "recipient": "Muhammad Rizkey",
+      "year": "2024",
+      "detail": "Anggota Tim Seven Nerds · kategori OASIS Chapter 9",
+      "image": "assets/project-certificate.webp"
+    },
+    {
+      "title": "Juara 2 — Majalah Dinding Tingkat Wira",
+      "issuer": "Palang Merah Remaja · Jakarta Utara",
+      "recipient": "Muhammad Rizky",
+      "year": "2023",
+      "detail": "Lomba Palang Merah Remaja se-Jakarta Utara",
+      "image": null,
+      "sourceFile": "Screenshot_20261205-170119.jpg"
+    },
+    {
+      "title": "Wartawan Magang Terbaik",
+      "issuer": "Totabuan News",
+      "recipient": "Muhammad Rizky",
+      "year": null,
+      "detail": "Penghargaan atas dedikasi dan kontribusi selama masa magang",
+      "image": null,
+      "sourceFile": "Screenshot_20261205-165400.jpg"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Karakter Teknik Grafika",
+      "type": "Ilustrasi",
+      "detail": "Eksplorasi karakter dengan seragam Teknik Grafika.",
+      "image": "assets/project-characters.webp",
+      "category": "ilustrasi"
+    },
+    {
+      "title": "Studi Potret Monokrom",
+      "type": "Ilustrasi · Potret",
+      "detail": "Kolase potret dengan permainan bentuk dan kontras.",
+      "image": "assets/project-portrait-art.webp",
+      "category": "ilustrasi"
+    },
+    {
+      "title": "Toy Story — Promo Pin",
+      "type": "Desain Promosi",
+      "detail": "Visual promosi produk pin dengan warna cerah dan elemen pop.",
+      "image": "assets/project-promo.webp",
+      "category": "grafika"
+    },
+    {
+      "title": "Chaos Crew — Key Visual",
+      "type": "Key Visual",
+      "detail": "Ilustrasi bertema kebersamaan dengan komposisi ekspresif.",
+      "image": "assets/project-chaos-crew.webp",
+      "category": "ilustrasi"
+    },
+    {
+      "title": "Perseus — Poster Tim",
+      "type": "Poster",
+      "detail": "Poster kolaborasi dengan tipografi skrip dan ilustrasi tangan.",
+      "image": "assets/project-perseus.webp",
+      "category": "poster"
+    },
+    {
+      "title": "Button Set — Graphic Collection",
+      "type": "Desain Merchandise",
+      "detail": "Kumpulan desain grafis untuk media button.",
+      "image": "assets/project-button-set-a.webp",
+      "category": "grafika"
+    },
+    {
+      "title": "Button Set — Character Series",
+      "type": "Desain Merchandise",
+      "detail": "Seri button dengan ilustrasi karakter dan gaya pop.",
+      "image": "assets/project-button-set-b.webp",
+      "category": "grafika"
+    },
+    {
+      "title": "CNC — Crew Portrait",
+      "type": "Kolase Ilustrasi",
+      "detail": "Kolase potret anggota crew dengan aksen warna.",
+      "image": "assets/project-crew.webp",
+      "category": "ilustrasi"
+    },
+    {
+      "title": "Polimedia — Admissions Campaign",
+      "type": "Poster Kampanye",
+      "detail": "Poster kampanye penerimaan mahasiswa baru Polimedia.",
+      "image": "assets/project-admission.webp",
+      "category": "poster"
+    },
+    {
+      "title": "OASIS Chapter 9 — Sertifikat",
+      "type": "Dokumen Grafis",
+      "detail": "Sertifikat pencapaian tim pada OASIS Chapter 9.",
+      "image": "assets/project-certificate.webp",
+      "category": "grafika"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Dokumentasi Perseus",
+      "event": "Perseus",
+      "image": null,
+      "sourceFile": "IMG_0816.JPG"
+    },
+    {
+      "title": "Dokumentasi Perseus",
+      "event": "Perseus",
+      "image": "assets/gallery-dsc00495.webp",
+      "sourceFile": "DSC00495.JPG"
+    },
+    {
+      "title": "Dokumentasi Perseus",
+      "event": "Perseus",
+      "image": null,
+      "sourceFile": "digicamfx-pg2016-2026-10-15T13-05-19.jpg"
+    },
+    {
+      "title": "Dokumentasi Perseus",
+      "event": "Perseus",
+      "image": null,
+      "sourceFile": "IMG-20260924-WA0035(1).jpg"
+    },
+    {
+      "title": "Dokumentasi Perseus",
+      "event": "Perseus",
+      "image": null,
+      "sourceFile": "IMG-20260923-WA0009(1).jpg"
+    },
+    {
+      "title": "Dokumentasi TG1C26",
+      "event": "TG1C26",
+      "image": null,
+      "sourceFile": "IMG-20260917-WA0081.jpg"
+    },
+    {
+      "title": "Dokumentasi TG1C26",
+      "event": "TG1C26",
+      "image": null,
+      "sourceFile": "IMG-20261125-WA0124.jpg"
+    },
+    {
+      "title": "Dokumentasi TG1C26",
+      "event": "TG1C26",
+      "image": null,
+      "sourceFile": "IMG-20261010-WA0195.jpg"
+    },
+    {
+      "title": "Dokumentasi TG1C26",
+      "event": "TG1C26",
+      "image": null,
+      "sourceFile": "IMG-20261007-WA0034.jpg"
+    },
+    {
+      "title": "Dokumentasi TG1C26",
+      "event": "TG1C26",
+      "image": null,
+      "sourceFile": "IMG-20261007-WA0033.jpg"
+    }
+  ]
+}
